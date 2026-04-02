@@ -206,7 +206,6 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-data/
 notebooks/churn_features.csv
 notebooks/model.pkl
 notebooks/survival_model.pkl
